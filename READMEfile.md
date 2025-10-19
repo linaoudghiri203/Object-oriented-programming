@@ -1,0 +1,9 @@
+Readme file
+In this code we implemented a media library that has media items such as videos, music, text documents and images. The users have the ability to view any of the metadata that are already in our code, the creator can add or remove any of the metadata, and staff are able to sort the library and organize it.
+
+1-	When you first run the code, a menu will be displayed, this is where you choose whether to log in as a 1-User or 2- Staff or 3-Creator. 
+2-If you choose user It is important to sign in first, then you will have to login. The user can only choose to diplay the media items available in the library
+After that a menu will be displayed to choose one of the media items that you want to view, whether it is videos or images etc., every time the user chooses one of the media items, the metadata of the media item selected will be printed, then the same menu will be displayed again,  it is important for our code that the users selects every metadata to be displayed in order to fill the media collection (Arraylist<MediaItem>). 
+3-	If you choose Staff, an input will be automatically required to login the input should be similar to the arguments of the object implemented (new Staff(username, password)) line 168/ 170.The staff can search for media items or organize the media items
+4-	If you choose creator, an input will be automatically required to login the input should be similar to the arguments of the object implemented (new Creator(username, password)) line 171/ 174. The creator can either add or remove media items.
+we have a problem in sort normally its a predefined method in java it comes with the package java.util but its unknown to this IDE.(we had no time to implement a sort for the  mediaCollections)
